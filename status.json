@@ -1,12 +1,12 @@
 {
   "status": "healthy",
-  "cpu_percent": 71.8,
-  "memory_percent": 26.9,
+  "cpu_percent": 40.6,
+  "memory_percent": 26.4,
   "disk_percent": 28.1,
-  "uptime_seconds": 585920,
+  "uptime_seconds": 586225,
   "agent_count": 0,
   "service_count": 7,
   "platform": "Ubuntu / ARM64",
   "amd64_emulation": false,
-  "updated_at": "2026-12-07T16:59:53Z"
+  "updated_at": "2026-12-07T17:04:57Z"
 }
