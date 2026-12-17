@@ -1,12 +1,12 @@
 {
   "status": "degraded",
-  "cpu_percent": 36.8,
+  "cpu_percent": 32.4,
   "memory_percent": 11.2,
   "disk_percent": 8.7,
-  "uptime_seconds": 1416546,
+  "uptime_seconds": 1416851,
   "agent_count": 0,
   "service_count": 5,
   "platform": "Ubuntu / ARM64",
   "amd64_emulation": false,
-  "updated_at": "2026-12-17T07:43:38Z"
+  "updated_at": "2026-12-17T07:48:43Z"
 }
