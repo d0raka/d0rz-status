@@ -3,10 +3,10 @@
   "cpu_percent": 30.9,
   "memory_percent": 10.3,
   "disk_percent": 9.2,
-  "uptime_seconds": 1481492,
+  "uptime_seconds": 1481793,
   "agent_count": 0,
   "service_count": 5,
   "platform": "Ubuntu / ARM64",
   "amd64_emulation": false,
-  "updated_at": "2026-12-18T01:46:04Z"
+  "updated_at": "2026-12-18T01:51:05Z"
 }
